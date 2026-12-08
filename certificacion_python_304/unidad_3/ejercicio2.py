@@ -1,0 +1,9 @@
+producto="teclado"
+precio=83.30
+total=precio*3
+descuento=0.15
+des=total*descuento
+print(f"{producto}:${total:.2f}")
+print("{}:${:.2f}".format(producto,total))
+print("descuento:",format(descuento,".0%"))
+print("{}:${:.2f}".format(producto,des))
